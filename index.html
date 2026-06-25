@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Java script task-9</title>
+    </head>
+    <body>
+
+        <div class="screen">
+            <div class="container">
+
+                <div class="heading">
+                    <h1>Product Management!!</h1>
+                </div>
+
+                <div class="topSection">
+                    <button id="addBtn">Add Product</button>
+
+                    <div id="loading" class="hidden">Loading...</div>
+                </div>
+
+                <p id="message"></p>
+
+                <div id="formContainer" class="hidden">
+
+                    <h2 id="formTitle"> Add Product Form</h2>
+
+                    <form id="productForm">
+                        <input type="text" id="productName" placeholder="Product Name" required>
+                        <input type="number" id="productPrice" placeholder="Price" required>
+                        <input type="url" id="imageUrl" placeholder="https://example.com/image.jpg" required>
+                        <button type="submit" id="submitBtn">Add Product</button>
+                        <button type="button" id="cancelBtn">Cancel</button>
+                    </form>
+                </div>
+
+                <div class="tableContainer">
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Price</th>
+                                <th>Avatar</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tableBody">
+
+                        </tbody>
+
+                    </table>
+                    
+                </div>
+
+                <div id="modal">
+
+                    <div id="modalContent">
+
+                        <span id="closeModal">&times;</span>
+
+                        <div id="productDetails">
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <button id="topBtn" class="hidden">↑ Top </button>
+
+        <script src="script.js"></script>
+    </body>
+</html>
